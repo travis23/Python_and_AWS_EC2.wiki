@@ -1,0 +1,5 @@
+Python code can be run on a remote AWS EC2 instance using PyCharm Professional as a local interface. Why would you want to do this? This allows you to stay in the familiar PyCharm IDE while using remote resources of your choice to run the Python code. 
+
+As a starting point see https://minhoryang.github.io/en/posts/connect-aws-ec2-instance-with-pycharm-professional/
+
+An open question is how to get files created remotely on the EC2 instance to the local machine in an automated way. 
